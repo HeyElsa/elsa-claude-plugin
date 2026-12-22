@@ -1,4 +1,4 @@
-# Elsa for Claude
+# Heyelsa for Claude
 
 Read-only crypto data from [Elsa](https://www.heyelsa.ai) in Claude: look up tokens, check a
 contract for red flags, browse prediction markets and perpetual pairs, and review your own
