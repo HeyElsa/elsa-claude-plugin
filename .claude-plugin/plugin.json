@@ -1,8 +1,8 @@
 {
   "name": "heyelsa",
   "displayName": "Heyelsa",
-  "version": "0.1.0",
-  "description": "Read-only crypto data from Elsa: token prices, contract safety checks, top holders, top and trending tokens, tokenized stocks, Polymarket markets and perpetual pairs, plus your own wallet's balances, portfolio, history, yields, positions, limit orders and swap quotes.",
+  "version": "0.1.1",
+  "description": "Read-only crypto data from Elsa: token prices, contract safety checks, top holders, top and trending tokens, tokenized stocks, Polymarket markets and perpetual pairs, plus your own wallet's balances, portfolio, history, yields, positions and existing limit orders.",
   "author": {
     "name": "Heyelsa",
     "url": "https://www.heyelsa.ai"
