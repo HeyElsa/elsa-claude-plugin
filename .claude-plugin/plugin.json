@@ -1,0 +1,19 @@
+{
+  "name": "elsa",
+  "displayName": "Elsa",
+  "version": "0.1.0",
+  "description": "Read-only crypto data from Elsa: token prices, contract safety checks, top holders, top and trending tokens, tokenized stocks, Polymarket markets and perpetual pairs, plus your own wallet's balances, portfolio, history, yields, positions, limit orders and swap quotes.",
+  "author": {
+    "name": "Elsa",
+    "url": "https://www.heyelsa.ai"
+  },
+  "homepage": "https://www.heyelsa.ai",
+  "repository": "https://github.com/HeyElsa/elsa-claude-plugin",
+  "license": "MIT",
+  "keywords": ["crypto", "defi", "tokens", "token-safety", "portfolio", "tokenized-stocks", "polymarket", "perpetuals", "yield"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://docs.heyelsa.ai",
+  "supportUrl": "https://app.heyelsa.ai/support",
+  "privacyPolicyUrl": "https://app.heyelsa.ai/privacy-policy",
+  "termsOfServiceUrl": "https://app.heyelsa.ai/terms-of-service"
+}
