@@ -11,7 +11,7 @@
   "repository": "https://github.com/HeyElsa/elsa-claude-plugin",
   "license": "MIT",
   "keywords": ["crypto", "defi", "tokens", "token-safety", "portfolio", "tokenized-stocks", "polymarket", "perpetuals", "yield"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.heyelsa.ai",
   "supportUrl": "https://app.heyelsa.ai/support",
   "privacyPolicyUrl": "https://app.heyelsa.ai/privacy-policy",
