@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "elsa": {
+    "heyelsa": {
       "type": "http",
       "url": "https://mcp.heyelsa.ai/mcp"
     }

@@ -1,5 +1,5 @@
 ---
-name: elsa
+name: heyelsa
 description: Use Elsa to look up crypto tokens, Polymarket markets and perpetual pairs, and to review the signed-in user's own wallet (balances, portfolio, history, yield, positions, limit orders, swap quotes). Read-only.
 ---
 
