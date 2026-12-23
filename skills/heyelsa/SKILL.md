@@ -1,12 +1,13 @@
 ---
 name: heyelsa
-description: Use Elsa to look up crypto tokens, Polymarket markets and perpetual pairs, and to review the signed-in user's own wallet (balances, portfolio, history, yield, positions, limit orders, swap quotes). Read-only.
+description: Use Elsa to look up crypto tokens, Polymarket markets and perpetual pairs, and to review the signed-in user's own wallet (balances, portfolio, history, yield, positions, existing limit orders). Read-only.
 ---
 
 # Elsa
 
-Elsa's tools are read-only. They cannot execute, sign or submit a transaction, so never
-tell the user that a swap, order or position change has been placed.
+Elsa's tools only read data. They cannot place, change or prepare an order, a swap or any other
+transaction. If the user asks to trade, swap, or open, change or close a position, say that this
+plugin cannot do it and that they can do it themselves in the Elsa app; do not draft the order.
 
 ## Choosing a tool
 
@@ -35,15 +36,9 @@ tell the user that a swap, order or position change has been placed.
 - Perpetuals: `get_available_perp_pairs`, then `get_perp_details` for one pair. Hyperliquid
   (crypto), Ondo Perps and Lighter are separate venues; keep the `provider` consistent across calls.
   Pass `provider` only when the user names a venue; otherwise list `all`.
-- Opening a perp position ("long BTC", "short ETH with 50 USDC at 5x"): call `get_perp_details`
-  for that pair with `side`, and `collateral_usd` and `leverage` only if the user gave them. Use
-  Hyperliquid for crypto unless the user names a venue, and Ondo Perps for a stock ticker. The
-  card shows the market and its Long and Short buttons open the trade in Elsa; say that the user
-  confirms it there, and never that a position was opened.
 - The user's wallet: `get_wallet_balances`, `get_portfolio_summary`, `get_transaction_history`,
   `get_yield_suggestions`, `get_yield_portfolio`, `get_perp_positions`, `get_limit_orders`,
   `polymarket_user_status`, and `get_points` for Elsa rewards points.
-- Swap estimates: `get_swap_quote`. Amounts are token amounts, not USD values.
 - Yields: `get_yield_suggestions`. For "best stablecoin yields" pass `tokens` such as
   `["USDC","USDT","DAI","USDS","USDE"]`; without `tokens` it suggests yields for the wallet's holdings.
 
@@ -51,6 +46,5 @@ tell the user that a swap, order or position change has been placed.
 
 - Wallet tools act on the wallet the user signed in with and take no address argument. They
   cannot look up another wallet.
-- A swap quote is an estimate that can change before execution. Present it as a quote only.
 - Report figures as returned; do not round token amounts or invent prices.
 - Do not give investment advice or recommend a trade.

@@ -14,7 +14,6 @@ Claude which tool fits which question. Nothing runs on your machine.
 - "Show the top holders of this token."
 - "Find Polymarket markets about the next Fed decision."
 - "What is in my Elsa wallet right now?"
-- "Quote a swap of 100 USDC to ETH on Base."
 
 ## Signing in
 
@@ -27,9 +26,8 @@ To disconnect, open Settings in Elsa and choose Disconnect under Connected apps.
 
 ## Read-only
 
-Elsa in Claude cannot execute, sign or submit a transaction, and it never holds your keys.
-A swap quote is an estimate; to trade, you send the request yourself in Elsa and approve it in
-your wallet. A token safety check is not investment advice.
+Elsa in Claude only reads. It cannot place, change or prepare an order, a swap or any other
+transaction, and it never holds your keys. A token safety check is not investment advice.
 
 Perpetuals and Polymarket data are not available in every region.
 
@@ -41,7 +39,7 @@ Perpetuals and Polymarket data are not available in every region.
 | Tokenized stocks | `get_stocks`, `get_stock_price_history` |
 | Prediction markets | `polymarket_search_markets`, `polymarket_advanced_search`, `polymarket_user_status` |
 | Perpetuals | `get_available_perp_pairs`, `get_perp_details`, `get_perp_positions` |
-| Your wallet | `get_wallet_balances`, `get_portfolio_summary`, `get_transaction_history`, `get_yield_suggestions`, `get_yield_portfolio`, `get_limit_orders`, `get_swap_quote`, `get_points`, `get_profile` |
+| Your wallet | `get_wallet_balances`, `get_portfolio_summary`, `get_transaction_history`, `get_yield_suggestions`, `get_yield_portfolio`, `get_limit_orders`, `get_points`, `get_profile` |
 
 ## Support and privacy
 
